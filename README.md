@@ -1,6 +1,6 @@
 # ТПО, лабораторная работа № 9: CI/CD с GitHub Actions
 
-[![Python autotests](https://github.com/iskxndxr1ch/tpo-lab9-ci/actions/workflows/run-tests.yml/badge.svg)](https://github.com/iskxndxr1ch/tpo-lab9-ci/actions/workflows/run-tests.yml)
+[![Python autotests](https://github.com/iskxndxrich/tpo-lab9-ci/actions/workflows/run-tests.yml/badge.svg)](https://github.com/iskxndxrich/tpo-lab9-ci/actions/workflows/run-tests.yml)
 
 Учебный репозиторий для лабораторной работы № 9 дисциплины «Тестирование программного обеспечения» (Московский политех, группа 231-336, Тимербаев И. А.).
 
